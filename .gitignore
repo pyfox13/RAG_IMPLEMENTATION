@@ -1,0 +1,29 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+rag_v0/venv/
+
+# Environment files
+.env
+
+# Chroma / vector DB persistence
+chroma_db/
+rag_v0/chroma_db/
+rag_v0/**/chroma_db/
+
+# Logs
+*.log
+

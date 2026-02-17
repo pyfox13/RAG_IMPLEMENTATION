@@ -1,0 +1,14 @@
+{
+  "collection": "rag_v0",
+  "persist_dir": "index/chroma",
+  "pdfs": [
+    "data/pdfs/Contractor_Compliance_Appendix.pdf",
+    "data/pdfs/Operations_Runbook.pdf",
+    "data/pdfs/Refund_and_Returns_Policy.pdf"
+  ],
+  "num_pages": 7,
+  "num_chunks": 10,
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "ingested_at": "2026-02-17T00:29:47.281764+00:00"
+}
